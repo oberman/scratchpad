@@ -1056,13 +1056,6 @@
   "price": "$4.99",
   "title": "Calm Your Tits USED"
  },
- "10421596881176": {
-  "available": true,
-  "handle": "travel-jumbling-tower-used",
-  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/files/b1359dd9-9cb3-41b7-80fb-2a09e278ab82.png?v=1789585461",
-  "price": "$4.99",
-  "title": "Travel Jumbling Tower USED"
- },
  "10421597176088": {
   "available": true,
   "handle": "monopoly-toy-story-used",
@@ -1420,13 +1413,6 @@
   "price": "$39.99",
   "title": "Human Punishment: Black Box USED"
  },
- "10502118015256": {
-  "available": true,
-  "handle": "frosthaven-gloomhaven-used",
-  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/files/ddce152e-31b6-4099-be72-c75e96b5e972.png?v=1792693909",
-  "price": "$199.99",
-  "title": "Frosthaven + Gloomhaven USED"
- },
  "10502137741592": {
   "available": true,
   "handle": "compact-heroes-used",
@@ -1742,6 +1728,13 @@
   "price": "$14.99",
   "title": "Warmachine: High Command USED"
  },
+ "4469325463665": {
+  "available": true,
+  "handle": "shadows-over-camelot-used",
+  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/products/3a7ebe801cf4ad3f2f8cf35170fce800_96155718-d935-412f-8469-7fff305702ef.jpg?v=1635355889",
+  "price": "$59.99",
+  "title": "Shadows Over Camelot USED"
+ },
  "4469328380017": {
   "available": true,
   "handle": "codenames-pictures-used",
@@ -1811,13 +1804,6 @@
   "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/files/9a536282-393c-4fb0-88aa-04a6a8e35af9.png?v=1788282732",
   "price": "$9.99",
   "title": "Secrets USED"
- },
- "4469575024753": {
-  "available": true,
-  "handle": "forbidden-desert-used",
-  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/products/3a7ebe801cf4ad3f2f8cf35170fce800_ce6c6188-e448-4c01-acbc-267a30eaaaed.jpg?v=1616599876",
-  "price": "$19.99",
-  "title": "Forbidden Desert USED"
  },
  "4469587378289": {
   "available": true,
@@ -2028,13 +2014,6 @@
   "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/products/3a7ebe801cf4ad3f2f8cf35170fce800_45fb303b-94e6-4d43-9aa4-dde4ea70f0f0.jpg?v=1625081684",
   "price": "$49.99",
   "title": "Hoplomachus Origins USED"
- },
- "6600913387633": {
-  "available": true,
-  "handle": "trash-pandas-used",
-  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/products/3a7ebe801cf4ad3f2f8cf35170fce800_d74ed619-e762-4313-a16f-df18a3a56405.jpg?v=1625083576",
-  "price": "$5.99",
-  "title": "Trash Pandas USED"
  },
  "6602365567089": {
   "available": true,
@@ -2686,13 +2665,6 @@
   "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/products/174fdb15d30961a7ca3935fa005e764e_e8eff185-070c-4be7-9130-57f7dc3ba82f.jpg?v=1658849364",
   "price": "$9.99",
   "title": "Jenga USED"
- },
- "6756443357297": {
-  "available": true,
-  "handle": "railways-of-the-world-expansion-used",
-  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/products/174fdb15d30961a7ca3935fa005e764e_a8a352bf-9671-433b-9c9e-58f89729a2b6.jpg?v=1658856950",
-  "price": "$74.99",
-  "title": "Railways of the World + Expansions USED"
  },
  "6756444504177": {
   "available": true,
