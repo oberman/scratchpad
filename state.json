@@ -1007,13 +1007,6 @@
   "price": "$7.99",
   "title": "Legendary Showdown USED"
  },
- "10418954567960": {
-  "available": true,
-  "handle": "mesozooic-used",
-  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/files/4480e03c-90c3-4632-9a12-26c6115d32e5.png?v=1789497638",
-  "price": "$9.99",
-  "title": "Mesozooic USED"
- },
  "10421555396888": {
   "available": true,
   "handle": "heart-and-brain-party-game-used",
@@ -1476,13 +1469,6 @@
   "price": "$4.99",
   "title": "Spot Light USED"
  },
- "10566253871384": {
-  "available": true,
-  "handle": "cards-against-humanity-1-expansions-used",
-  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/files/fb794e64-0121-4fca-bed5-e8149d86affc_50b10eae-0ae3-4eaf-b11f-ed670408fc33.jpg?v=1794415199",
-  "price": "$19.99",
-  "title": "Cards Against Humanity + 1 Expansions USED"
- },
  "10566266814744": {
   "available": true,
   "handle": "selfish-space-edition-used",
@@ -1868,6 +1854,13 @@
   "price": "$24.99",
   "title": "Heads of State USED"
  },
+ "4469797748849": {
+  "available": true,
+  "handle": "element-used",
+  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/products/3a7ebe801cf4ad3f2f8cf35170fce800_0f468149-3ff7-4bbc-8df3-85b845a8c8b3.jpg?v=1614630615",
+  "price": "$14.99",
+  "title": "Element USED"
+ },
  "4469801681009": {
   "available": true,
   "handle": "bears-vs-babies-used",
@@ -2141,13 +2134,6 @@
   "price": "$9.99",
   "title": "Cranium USED"
  },
- "6631695941745": {
-  "available": true,
-  "handle": "mastermind-used",
-  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/products/3a7ebe801cf4ad3f2f8cf35170fce800_b55115c0-7eb4-4c4c-ab30-44c42a73fd43.jpg?v=1767897661",
-  "price": "$9.99",
-  "title": "Mastermind USED"
- },
  "6631696302193": {
   "available": true,
   "handle": "trapwords-used",
@@ -2176,26 +2162,12 @@
   "price": "$19.99",
   "title": "Pathfinder Adventure Card Game: Skull & Shackles USED"
  },
- "6640730243185": {
-  "available": true,
-  "handle": "pandemic-reign-of-cthulhu-used",
-  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/products/3a7ebe801cf4ad3f2f8cf35170fce800_a843178b-0117-4444-ad44-bf190cd410d3.jpg?v=1634158068",
-  "price": "$24.99",
-  "title": "Pandemic: Reign of Cthulhu USED"
- },
  "6640732471409": {
   "available": true,
   "handle": "fantasy-frontier-used",
   "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/products/3a7ebe801cf4ad3f2f8cf35170fce800_4a5927aa-0888-4ce2-8e0d-e0851d1d2c6f.jpg?v=1634158508",
   "price": "$29.99",
   "title": "Fantasy Frontier USED"
- },
- "6643768361073": {
-  "available": true,
-  "handle": "tiny-epic-dinosaurs-used",
-  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/products/3a7ebe801cf4ad3f2f8cf35170fce800_1b552501-8379-4982-8908-d89a74fac04e.jpg?v=1634831647",
-  "price": "$14.99",
-  "title": "Tiny Epic Dinosaurs USED"
  },
  "6645691646065": {
   "available": true,
@@ -2610,13 +2582,6 @@
   "price": "$24.99",
   "title": "Dragon Island USED"
  },
- "6756142678129": {
-  "available": true,
-  "handle": "tiny-epic-quest-used",
-  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/products/174fdb15d30961a7ca3935fa005e764e_cdaf7d9b-f463-4ac1-83f8-63ac9f98957c.jpg?v=1658845675",
-  "price": "$14.99",
-  "title": "Tiny Epic Quest USED"
- },
  "6756143857777": {
   "available": true,
   "handle": "mint-delivery-used",
@@ -2735,13 +2700,6 @@
   "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/products/174fdb15d30961a7ca3935fa005e764e_8dd9930b-933c-442f-a5da-2c219f3c7874.jpg?v=1742406465",
   "price": "$9.99",
   "title": "Othello USED"
- },
- "6758545162353": {
-  "available": true,
-  "handle": "the-wizard-always-wins-used",
-  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/products/174fdb15d30961a7ca3935fa005e764e_ad03784f-af07-498b-8faa-c672eaa740c7.jpg?v=1659207254",
-  "price": "$9.99",
-  "title": "The Wizard Always Wins USED"
  },
  "6758557417585": {
   "available": true,
@@ -3302,13 +3260,6 @@
   "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/files/3f78cb4dea35de8ccc2902321542e07c_4a80dbb4-8b61-453d-bfca-716713369f27.jpg?v=1702745268",
   "price": "$49.99",
   "title": "Descent Journeys in the Dark 2nd Edition Core USED"
- },
- "8897376387352": {
-  "available": true,
-  "handle": "torres-used",
-  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/files/60c7d53fd0f99f33f8758ae817648f52_6fc7f7b7-6464-4af8-b245-d3adbafa8bb3.jpg?v=1704398279",
-  "price": "$24.99",
-  "title": "Torres USED"
  },
  "8905621176600": {
   "available": true,
@@ -4177,13 +4128,6 @@
   "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/files/fd8e3cb2-9650-4fab-b613-1a5f2b05c4f8_21cb95fe-9634-407e-8406-617f302aaa43.jpg?v=1752430697",
   "price": "$14.99",
   "title": "Hold Your Ground USED"
- },
- "9817969197336": {
-  "available": true,
-  "handle": "incohearant-used",
-  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/files/4c0da953-01db-45dd-8c70-588d80842016_2f4cdf97-52c3-465c-8ec9-809608c2a049.jpg?v=1752439888",
-  "price": "$14.99",
-  "title": "Incohearant USED"
  },
  "9825877819672": {
   "available": true,
