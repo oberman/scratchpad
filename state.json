@@ -1343,13 +1343,6 @@
   "price": "$9.99",
   "title": "Dream On! USED"
  },
- "10695940899096": {
-  "available": true,
-  "handle": "survivor-used",
-  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/files/18fcb1c5-69cb-45e2-80f9-f2cf90ac75b3_63e41494-2582-456a-a571-a161d9dc7d19.jpg?v=1797265402",
-  "price": "$4.99",
-  "title": "Survivor USED"
- },
  "10710687875352": {
   "available": true,
   "handle": "the-red-cathedral-contractors-expansion-used",
@@ -1720,13 +1713,6 @@
   "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/products/3a7ebe801cf4ad3f2f8cf35170fce800_9af3f287-7b87-459d-be35-b27992868232.jpg?v=1764624874",
   "price": "$9.99",
   "title": "Kids Against Maturity USED"
- },
- "6624169263217": {
-  "available": true,
-  "handle": "decktective-the-gaze-of-the-ghost-used",
-  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/products/3a7ebe801cf4ad3f2f8cf35170fce800_29486a72-c14a-4270-b732-4b800d52e8fd.jpg?v=1630518775",
-  "price": "$6.99",
-  "title": "Decktective: The Gaze of the Ghost USED"
  },
  "6624198033521": {
   "available": true,
@@ -2421,6 +2407,13 @@
   "price": "$159.99",
   "title": "World of Warcraft Trading Card Game USED"
  },
+ "8145312416024": {
+  "available": true,
+  "handle": "dingos-dreams-used",
+  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/products/60c7d53fd0f99f33f8758ae817648f52_90ae1a1e-c8e8-48bc-b188-53e158faba90.jpg?v=1676487987",
+  "price": "$14.99",
+  "title": "Dingo's Dreams USED"
+ },
  "8154014941464": {
   "available": true,
   "handle": "tempus-used",
@@ -2679,6 +2672,13 @@
   "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/files/934c44ecc49a2dde1bc2efd799e01cf9_ec78350d-8391-482e-8434-9058a3f22312.jpg?v=1698865685",
   "price": "$14.99",
   "title": "Faux Diamonds USED"
+ },
+ "8801596211480": {
+  "available": true,
+  "handle": "ten-used",
+  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/files/60c7d53fd0f99f33f8758ae817648f52_2cee26db-5adf-4144-a004-2c506ad397ab.jpg?v=1699026221",
+  "price": "$9.99",
+  "title": "TEN USED"
  },
  "8814288994584": {
   "available": true,
