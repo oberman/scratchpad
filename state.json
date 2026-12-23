@@ -223,6 +223,13 @@
   "price": "$24.99",
   "title": "Beowulf: The Legend USED"
  },
+ "10249179922712": {
+  "available": true,
+  "handle": "cleopatra-and-the-society-of-architects-used",
+  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/files/04ae76a9-3ad8-4a81-9cbc-8a703f5014fe.png?v=1776988402",
+  "price": "$19.99",
+  "title": "Cleopatra and the Society of Architects USED"
+ },
  "10249197846808": {
   "available": true,
   "handle": "sunrise-city-used",
@@ -839,13 +846,6 @@
   "price": "$4.99",
   "title": "Cat Match Up Game USED"
  },
- "10424045994264": {
-  "available": true,
-  "handle": "wise-and-otherwise-used",
-  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/files/013b48d6-e535-4c7b-9a0c-9e36a52be976.png?v=1789664833",
-  "price": "$9.99",
-  "title": "Wise and Otherwise USED"
- },
  "10424046125336": {
   "available": true,
   "handle": "sally-face-strange-nightmares-deluxe-edition-used",
@@ -859,13 +859,6 @@
   "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/files/f23d2042-adc9-4472-8444-5e7b240da963.png?v=1789665144",
   "price": "$4.99",
   "title": "United States Geography Bingo USED"
- },
- "10430372053272": {
-  "available": true,
-  "handle": "eleven-used",
-  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/files/ae86eb2e-fbad-45c1-82dd-76fca0670ced.png?v=1790016403",
-  "price": "$24.99",
-  "title": "Eleven USED"
  },
  "10430374445336": {
   "available": true,
@@ -1462,6 +1455,13 @@
   "price": "$19.99",
   "title": "Damage Report USED"
  },
+ "4469888286833": {
+  "available": true,
+  "handle": "blood-rage-used",
+  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/products/e9324cefbadd1b8bcfabadaf24ac6a6d_cda09574-fb2d-4466-bf0d-5fc5b22360ae.jpg?v=1646078888",
+  "price": "$39.99",
+  "title": "Blood Rage USED"
+ },
  "4469937799281": {
   "available": true,
   "handle": "conquest-of-the-fallen-lands-used",
@@ -1776,6 +1776,13 @@
   "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/products/ee6b2780ff8a3f95349b6061395b09d8_31bdab9f-c806-4c97-85df-3167fdf5192e.jpg?v=1753298406",
   "price": "$29.99",
   "title": "Maglev Metro USED"
+ },
+ "6691546529905": {
+  "available": true,
+  "handle": "axis-allies-1941-used",
+  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/products/3a7ebe801cf4ad3f2f8cf35170fce800_1cf7b024-576d-460e-906d-ea415caeee53.jpg?v=1645032545",
+  "price": "$19.99",
+  "title": "Axis & Allies 1941 USED"
  },
  "6697728147569": {
   "available": true,
