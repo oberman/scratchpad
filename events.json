@@ -1,6 +1,83 @@
 [
  {
   "available": true,
+  "guid": "6643083509873-2026-12-29T02:20:40+00:00",
+  "handle": "7-wonders-duel-used",
+  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/products/3a7ebe801cf4ad3f2f8cf35170fce800_075fedcb-af18-4161-afd6-f4015871ee2c.jpg?v=1634743606",
+  "kind": "New listing",
+  "price": "$15.99",
+  "product_id": "6643083509873",
+  "time": "2026-12-29T02:20:40+00:00",
+  "title": "7 Wonders: Duel USED"
+ },
+ {
+  "available": true,
+  "guid": "10745060131096-2026-12-29T02:20:40+00:00",
+  "handle": "qawale-used",
+  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/files/f1f2e750-a83b-4ea7-8ca7-db9e84080bb7.jpg?v=1798495427",
+  "kind": "New listing",
+  "price": "$19.99",
+  "product_id": "10745060131096",
+  "time": "2026-12-29T02:20:40+00:00",
+  "title": "Qawale USED"
+ },
+ {
+  "available": true,
+  "guid": "4469405646961-2026-12-29T02:20:40+00:00",
+  "handle": "catan-used",
+  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/products/3a7ebe801cf4ad3f2f8cf35170fce800_ace1de7d-e081-4b68-b1d7-338e0ec763a2.jpg?v=1773676338",
+  "kind": "New listing",
+  "price": "$24.99",
+  "product_id": "4469405646961",
+  "time": "2026-12-29T02:20:40+00:00",
+  "title": "Catan USED"
+ },
+ {
+  "available": true,
+  "guid": "6640731324529-2026-12-29T02:20:40+00:00",
+  "handle": "raiders-of-scythia-used",
+  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/products/3a7ebe801cf4ad3f2f8cf35170fce800_b828d693-9a88-41e1-bb29-e6e85b249fdf.jpg?v=1634158289",
+  "kind": "New listing",
+  "price": "$29.99",
+  "product_id": "6640731324529",
+  "time": "2026-12-29T02:20:40+00:00",
+  "title": "Raiders of Scythia USED"
+ },
+ {
+  "available": true,
+  "guid": "8177928405272-2026-12-29T02:20:40+00:00",
+  "handle": "explorers-of-the-north-sea-expansion",
+  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/products/02c45f173d8b92b36e5bdb1031a4ecaa_a3777b89-70d4-4f5e-8743-d7dbc59785e3.png?v=1678134118",
+  "kind": "New listing",
+  "price": "$44.99",
+  "product_id": "8177928405272",
+  "time": "2026-12-29T02:20:40+00:00",
+  "title": "Explorers of the North Sea + Expansion"
+ },
+ {
+  "available": true,
+  "guid": "6709339357297-2026-12-29T02:20:40+00:00",
+  "handle": "indian-summer-used",
+  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/products/3a7ebe801cf4ad3f2f8cf35170fce800_2a74fa2b-ab2f-4f48-8055-098f8fea9fce.jpg?v=1648487870",
+  "kind": "New listing",
+  "price": "$29.99",
+  "product_id": "6709339357297",
+  "time": "2026-12-29T02:20:40+00:00",
+  "title": "Indian Summer USED"
+ },
+ {
+  "available": true,
+  "guid": "8138848469272-2026-12-29T02:20:40+00:00",
+  "handle": "nemos-war-used",
+  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/products/02c45f173d8b92b36e5bdb1031a4ecaa_c6927b81-9120-4b83-bce6-d235b74b3ca4.png?v=1675984342",
+  "kind": "New listing",
+  "price": "$29.99",
+  "product_id": "8138848469272",
+  "time": "2026-12-29T02:20:40+00:00",
+  "title": "Nemo's War USED"
+ },
+ {
+  "available": true,
   "guid": "10367367315736-2026-12-24T02:30:30+00:00",
   "handle": "sheep-in-disguise-used",
   "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/files/e7fe28fa-79a8-4f87-b927-64d27a685e80.png?v=1786042342",

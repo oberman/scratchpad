@@ -20,13 +20,6 @@
   "price": "$19.99",
   "title": "West Riding Revisited USED"
  },
- "10020948050200": {
-  "available": true,
-  "handle": "vamp-on-the-batwalk",
-  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/files/6af36722-b019-49a1-8270-47f7593acbbb.jpg?v=1767371594",
-  "price": "$9.99",
-  "title": "Vamp on the Batwalk USED"
- },
  "10021761679640": {
   "available": true,
   "handle": "struggle-of-empires-used",
@@ -1217,6 +1210,13 @@
   "price": "$9.99",
   "title": "Dream On! USED"
  },
+ "10745060131096": {
+  "available": true,
+  "handle": "qawale-used",
+  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/files/f1f2e750-a83b-4ea7-8ca7-db9e84080bb7.jpg?v=1798495427",
+  "price": "$19.99",
+  "title": "Qawale USED"
+ },
  "4469315928177": {
   "available": true,
   "handle": "warmachine-high-command-used",
@@ -1251,6 +1251,13 @@
   "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/files/1953d0c2-22d9-40d2-b1b2-9d51aa829493.png?v=1768404053",
   "price": "$19.99",
   "title": "Xibalba USED"
+ },
+ "4469405646961": {
+  "available": true,
+  "handle": "catan-used",
+  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/products/3a7ebe801cf4ad3f2f8cf35170fce800_ace1de7d-e081-4b68-b1d7-338e0ec763a2.jpg?v=1773676338",
+  "price": "$24.99",
+  "title": "Catan USED"
  },
  "4469488025713": {
   "available": true,
@@ -1623,12 +1630,26 @@
   "price": "$19.99",
   "title": "Pathfinder Adventure Card Game: Skull & Shackles USED"
  },
+ "6640731324529": {
+  "available": true,
+  "handle": "raiders-of-scythia-used",
+  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/products/3a7ebe801cf4ad3f2f8cf35170fce800_b828d693-9a88-41e1-bb29-e6e85b249fdf.jpg?v=1634158289",
+  "price": "$29.99",
+  "title": "Raiders of Scythia USED"
+ },
  "6640732471409": {
   "available": true,
   "handle": "fantasy-frontier-used",
   "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/products/3a7ebe801cf4ad3f2f8cf35170fce800_4a5927aa-0888-4ce2-8e0d-e0851d1d2c6f.jpg?v=1634158508",
   "price": "$29.99",
   "title": "Fantasy Frontier USED"
+ },
+ "6643083509873": {
+  "available": true,
+  "handle": "7-wonders-duel-used",
+  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/products/3a7ebe801cf4ad3f2f8cf35170fce800_075fedcb-af18-4161-afd6-f4015871ee2c.jpg?v=1634743606",
+  "price": "$15.99",
+  "title": "7 Wonders: Duel USED"
  },
  "6645691646065": {
   "available": true,
@@ -1755,6 +1776,13 @@
   "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/products/e9324cefbadd1b8bcfabadaf24ac6a6d_cf0d64e4-2b95-4bdb-be28-80be4bdff53e.jpg?v=1646941830",
   "price": "$79.99",
   "title": "Descent: Legends of the Dark USED"
+ },
+ "6709339357297": {
+  "available": true,
+  "handle": "indian-summer-used",
+  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/products/3a7ebe801cf4ad3f2f8cf35170fce800_2a74fa2b-ab2f-4f48-8055-098f8fea9fce.jpg?v=1648487870",
+  "price": "$29.99",
+  "title": "Indian Summer USED"
  },
  "6709342896241": {
   "available": true,
@@ -2162,6 +2190,13 @@
   "price": "$19.99",
   "title": "Porta Nigra USED"
  },
+ "8138848469272": {
+  "available": true,
+  "handle": "nemos-war-used",
+  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/products/02c45f173d8b92b36e5bdb1031a4ecaa_c6927b81-9120-4b83-bce6-d235b74b3ca4.png?v=1675984342",
+  "price": "$29.99",
+  "title": "Nemo's War USED"
+ },
  "8143982297368": {
   "available": true,
   "handle": "world-of-warcraft-trading-card-game-used",
@@ -2189,6 +2224,13 @@
   "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/products/02c45f173d8b92b36e5bdb1031a4ecaa_7499c462-c4ed-4c5b-a3ee-8409f35b0650.png?v=1678132089",
   "price": "$14.99",
   "title": "Venn USED"
+ },
+ "8177928405272": {
+  "available": true,
+  "handle": "explorers-of-the-north-sea-expansion",
+  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/products/02c45f173d8b92b36e5bdb1031a4ecaa_a3777b89-70d4-4f5e-8743-d7dbc59785e3.png?v=1678134118",
+  "price": "$44.99",
+  "title": "Explorers of the North Sea + Expansion"
  },
  "8189197680920": {
   "available": true,
