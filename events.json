@@ -1,6 +1,39 @@
 [
  {
   "available": true,
+  "guid": "6631696498801-2026-12-31T21:01:38+00:00",
+  "handle": "hanabi-used",
+  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/products/3a7ebe801cf4ad3f2f8cf35170fce800_fb312828-ae3f-43f1-929d-5d6861536600.jpg?v=1632327186",
+  "kind": "New listing",
+  "price": "$4.99",
+  "product_id": "6631696498801",
+  "time": "2026-12-31T21:01:38+00:00",
+  "title": "Hanabi USED"
+ },
+ {
+  "available": true,
+  "guid": "9518575190296-2026-12-31T21:01:38+00:00",
+  "handle": "abducktion-used",
+  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/files/60c7d53fd0f99f33f8758ae817648f52_cbddca0d-57b0-4f6d-80b3-b90e7e470725.jpg?v=1728753760",
+  "kind": "New listing",
+  "price": "$16.99",
+  "product_id": "9518575190296",
+  "time": "2026-12-31T21:01:38+00:00",
+  "title": "Abducktion USED"
+ },
+ {
+  "available": true,
+  "guid": "9200823402776-2026-12-31T21:01:38+00:00",
+  "handle": "kites-used",
+  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/files/3f78cb4dea35de8ccc2902321542e07c_82a784e6-05d2-4523-b260-b8be2febeb97.jpg?v=1714684445",
+  "kind": "New listing",
+  "price": "$9.99",
+  "product_id": "9200823402776",
+  "time": "2026-12-31T21:01:38+00:00",
+  "title": "Kites USED"
+ },
+ {
+  "available": true,
   "guid": "10756133159192-2026-12-31T00:01:40+00:00",
   "handle": "oracle-used",
   "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/files/e9f4e3d1-315c-4f2e-8232-8f99885e774d.png?v=1798674826",
