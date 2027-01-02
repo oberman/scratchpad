@@ -1,6 +1,94 @@
 [
  {
   "available": true,
+  "guid": "4469793194097-2027-01-02T17:10:53+00:00",
+  "handle": "evolution-climate-used",
+  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/products/3a7ebe801cf4ad3f2f8cf35170fce800_04663fb7-53ef-46a4-aa3e-25573573e8a7.jpg?v=1621268472",
+  "kind": "New listing",
+  "price": "$29.99",
+  "product_id": "4469793194097",
+  "time": "2027-01-02T17:10:53+00:00",
+  "title": "Evolution: Climate USED"
+ },
+ {
+  "available": true,
+  "guid": "8514168226072-2027-01-02T17:10:53+00:00",
+  "handle": "the-hunger-used",
+  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/files/829a701a87997371ad122600ed0bbefe_cb0b089f-7e48-4529-95a5-4c503c683c6a.jpg?v=1691522275",
+  "kind": "New listing",
+  "price": "$24.99",
+  "product_id": "8514168226072",
+  "time": "2027-01-02T17:10:53+00:00",
+  "title": "The Hunger USED"
+ },
+ {
+  "available": true,
+  "guid": "4469587181681-2027-01-02T17:10:53+00:00",
+  "handle": "jaipur-used",
+  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/products/3a7ebe801cf4ad3f2f8cf35170fce800_a8dd7545-bc25-4584-8cb5-632317eee325.jpg?v=1772047695",
+  "kind": "New listing",
+  "price": "$13.99",
+  "product_id": "4469587181681",
+  "time": "2027-01-02T17:10:53+00:00",
+  "title": "Jaipur USED"
+ },
+ {
+  "available": true,
+  "guid": "6771370983537-2027-01-02T17:10:53+00:00",
+  "handle": "hanamikoji-used",
+  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/products/174fdb15d30961a7ca3935fa005e764e_08adff1e-f48b-49df-b87e-9333b1ef5232.jpg?v=1661795099",
+  "kind": "New listing",
+  "price": "$9.99",
+  "product_id": "6771370983537",
+  "time": "2027-01-02T17:10:53+00:00",
+  "title": "Hanamikoji USED"
+ },
+ {
+  "available": true,
+  "guid": "10763871453464-2027-01-02T17:10:53+00:00",
+  "handle": "weinhandler-used",
+  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/files/18fcb1c5-69cb-45e2-80f9-f2cf90ac75b3_73942dbb-6260-4775-abcd-feb0932beec2.jpg?v=1798906842",
+  "kind": "New listing",
+  "price": "$9.99",
+  "product_id": "10763871453464",
+  "time": "2027-01-02T17:10:53+00:00",
+  "title": "Weinhandler USED"
+ },
+ {
+  "available": true,
+  "guid": "4469517025393-2027-01-02T17:10:53+00:00",
+  "handle": "oregon-trail-used",
+  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/products/3a7ebe801cf4ad3f2f8cf35170fce800_622baf15-0b29-4b32-85e8-897ec068c4b5.jpg?v=1765996788",
+  "kind": "New listing",
+  "price": "$9.99",
+  "product_id": "4469517025393",
+  "time": "2027-01-02T17:10:53+00:00",
+  "title": "The Oregon Trail: Card Game USED"
+ },
+ {
+  "available": true,
+  "guid": "10763868700952-2027-01-02T17:10:53+00:00",
+  "handle": "squarrels-used",
+  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/files/18fcb1c5-69cb-45e2-80f9-f2cf90ac75b3_bfa34201-dcec-448f-ad5a-86849dcdca9c.jpg?v=1798906727",
+  "kind": "New listing",
+  "price": "$4.99",
+  "product_id": "10763868700952",
+  "time": "2027-01-02T17:10:53+00:00",
+  "title": "Squarrels USED"
+ },
+ {
+  "available": true,
+  "guid": "10763867914520-2027-01-02T17:10:53+00:00",
+  "handle": "simons-cat-used",
+  "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/files/a961dde0-dfb0-4857-bbd4-6acc39e30c5c.jpg?v=1798906611",
+  "kind": "New listing",
+  "price": "$4.99",
+  "product_id": "10763867914520",
+  "time": "2027-01-02T17:10:53+00:00",
+  "title": "Simon's Cat USED"
+ },
+ {
+  "available": true,
   "guid": "6631696498801-2026-12-31T21:01:38+00:00",
   "handle": "hanabi-used",
   "image": "https://cdn.shopify.com/s/files/1/0273/6868/5681/products/3a7ebe801cf4ad3f2f8cf35170fce800_fb312828-ae3f-43f1-929d-5d6861536600.jpg?v=1632327186",
